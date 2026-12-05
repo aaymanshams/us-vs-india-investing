@@ -1,0 +1,29 @@
+Analysis window: 2011-01-03 to 2025-12-31, 3580 common trading days
+VOO: 3772 raw rows in window, 0 empty/invalid, 0 duplicate dates
+QQQ: 3772 raw rows in window, 0 empty/invalid, 0 duplicate dates
+NIFTYBEES.NS: 3697 raw rows in window, 0 empty/invalid, 0 duplicate dates
+INR=X: 3904 raw rows in window, 0 empty/invalid, 0 duplicate dates
+VOO: 192 days dropped because the other market was closed
+QQQ: 192 days dropped because the other market was closed
+NIFTYBEES.NS: 115 days dropped because the other market was closed
+Bad ticks removed (far from the 5-day median): 4
+  2012-01-27 INR=X close=52.493 vs nearby median 50.000 (+5.0%)
+  2012-01-31 INR=X close=52.493 vs nearby median 49.500 (+6.0%)
+  2019-12-19 NIFTYBEES.NS close=13.020 vs nearby median 128.616 (-89.9%)
+  2019-12-20 NIFTYBEES.NS close=13.034 vs nearby median 129.254 (-89.9%)
+USD/INR forward-filled on 8 of 3580 days (no FX quote that day)
+Missing values after alignment: 0
+Large one-day moves kept (FX > 3%, ETF > 8%): 13
+  2013-08-28 INR=X +4.0%
+  2013-09-04 INR=X +3.2%
+  2013-09-05 INR=X -3.4%
+  2020-03-12 VOO -9.7%
+  2020-03-12 QQQ -9.2%
+  2020-03-13 VOO +9.3%
+  2020-03-13 QQQ +8.5%
+  2020-03-16 VOO -11.7%
+  2020-03-16 QQQ -12.0%
+  2020-03-23 NIFTYBEES.NS -10.2%
+  2020-03-24 VOO +9.5%
+  2025-04-09 VOO +9.3%
+  2025-04-09 QQQ +12.0%

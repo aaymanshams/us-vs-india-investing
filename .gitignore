@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# raw downloads and the database are rebuilt by ./run.sh
+data/raw/
+data/*.duckdb
+data/*.duckdb.wal
